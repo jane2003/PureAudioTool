@@ -21,12 +21,11 @@
 - 默认自定义输入/输出目录，**默认不写入源目录**，防止污染母带文件夹
 - 配置保存在程序同级 `config.json` 中，不写注册表，可随时整体移动到任意盘符或 U 盘运行
 
-## 换机使用说明
+## 换机使用说明（开箱即用）
 
-1. 从本仓库 **Releases** 下载 `PureAudioTool.exe`，放入任意文件夹。
-2. 在同级新建 `bin/` 文件夹，放入开源引擎：
-   - **必需**：`ffmpeg.exe`、`ffprobe.exe`
-   - **可选（提升 AAC 音质）**：`qaac64.exe`（+ `libsoxr64.dll`）或 `fdkaac.exe`，程序启动时自动检测优先调用，无可用环境时自动回退 FFmpeg AAC。
+1. 前往本仓库 [Releases](https://github.com/jane2003/PureAudioTool/releases/latest) 页面下载完整绿色整合包 **`PureAudioTool_Portable_v1.0.0_Win64.zip`**（已内置 `PureAudioTool.exe`、`ffmpeg.exe`、`ffprobe.exe`、`qaac64.exe`、`libsoxr64.dll`）。
+2. 解压到任意盘符/文件夹，直接双击 **`PureAudioTool.exe`** 即可使用（免安装、免登录、完全离线）。
+   - 若目标电脑已装 Apple 运行库，AAC 自动调用 `QAAC (Apple)`；若未装，自动平滑回退到内置 `FFmpeg AAC`，无需任何手动配置。
 
 ## 从源码运行或打包
 
