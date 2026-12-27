@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Large/third-party runtime binaries (place locally in bin/)
+bin/*.exe
+bin/*.dll
+bin/QTfiles*/
+
+# User runtime config & outputs
+config.json
+Output/
+tests/_tmp_run/
+tests/_qaac_test/
